@@ -1,0 +1,4 @@
+project_id = "dytunpmxvkodvnhmkhem"
+
+[functions.mama-chat]
+verify_jwt = false

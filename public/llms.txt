@@ -1,0 +1,11 @@
+# MamaFit AI
+
+> An AI-powered pregnancy wellness companion that helps expectant mothers track hydration, nutrition, physical activity, and receive personalized exercise guidance and coaching throughout their pregnancy journey.
+
+## Pages
+
+- [Home](/): Overview of MamaFit AI features including water tracking, nutrition insights, activity monitoring, and AI coaching.
+- [Activity](/activity): Track daily physical activity, step counts, and pregnancy-safe movement goals.
+- [Nutrition](/nutrition): Browse pregnancy nutrition guidance, healthy food recommendations, and meal planning tips organized by Indian regional cuisines.
+- [Exercise](/exercise): Access trimester-specific pregnancy exercises, workout routines, and fitness guidance tailored for expectant mothers.
+- [Coach](/coach): Get personalized AI-powered pregnancy coaching, wellness tips, and answers to common pregnancy questions.
